@@ -1,0 +1,12 @@
+.env
+.DS_Store
+node_modules/
+workspace/
+
+# Codex session and runtime files
+codex-config/sessions/
+codex-config/history.jsonl
+codex-config/log/
+codex-config/tmp/
+codex-config/.personality_migration
+codex-config/version.json

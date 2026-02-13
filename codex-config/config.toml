@@ -1,0 +1,15 @@
+model = "gpt-5-mini"
+model_provider = "azure"
+model_reasoning_effort = "medium"
+
+[model_providers.azure]
+name = "Azure OpenAI"
+base_url = "https://gai-443-openai.openai.azure.com/openai/v1"
+env_key = "AZURE_OPENAI_API_KEY"
+wire_api = "responses"
+
+[tools]
+web_search = "live"
+
+[projects."/workspace"]
+trust_level = "trusted"

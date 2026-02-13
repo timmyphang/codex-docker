@@ -1,0 +1,20 @@
+services:
+  codex:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: codex-docker
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./workspace:/workspace
+      - ./codex-config:/home/coder/.codex
+      - /var/run/docker.sock:/var/run/docker.sock
+      - /Users/timphang/Downloads:/home/coder/Downloads
+    env_file:
+      - .env
+    restart: unless-stopped
+
+networks:
+  default:
+    driver: bridge
