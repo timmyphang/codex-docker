@@ -9,7 +9,7 @@ env_key = "AZURE_OPENAI_API_KEY"
 wire_api = "responses"
 
 [tools]
-web_search = "live"
+web_search = true
 
 [projects."/workspace"]
 trust_level = "trusted"
